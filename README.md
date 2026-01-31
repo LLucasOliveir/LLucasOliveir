@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Me chamo Lucas, Tenho 22 anos e estou fazendo minha graduação em Analise e desenvolvimento de sistemas.
+
+Atualmente aprendendo skills front end com HTML, JavaScript e CSS, mas tambem me aventurando em Python
